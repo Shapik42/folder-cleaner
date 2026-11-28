@@ -1,11 +1,13 @@
 from pathlib import Path
 
+
 def get_target_folder(filename: str, rules: dict[str, list[str]]) -> str:
     extension = Path(filename).suffix.lower()
-    for i in rules.keys():
+    for i in rules:
         if extension in rules[i]:
             return i
     return "Other"
+
 
 def plan_organization(
     folder_path: str, rules: dict[str, list[str]]
@@ -19,6 +21,7 @@ def plan_organization(
         destination = base_dir / target_folder_name / item.name
         plan.append((item, destination))
     return plan
+
 
 def apply_organization(plan: list[tuple[Path, Path]]) -> int:
     moved_count = 0

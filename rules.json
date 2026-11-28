@@ -1,0 +1,36 @@
+{
+  "Images": [
+    ".jpg",
+    ".jpeg",
+    ".png",
+    ".gif",
+    ".webp",
+    ".svg"
+  ],
+  "Documents": [
+    ".pdf",
+    ".docx",
+    ".doc",
+    ".txt",
+    ".xlsx",
+    ".pptx"
+  ],
+  "Archives": [
+    ".zip",
+    ".rar",
+    ".7z",
+    ".tar",
+    ".gz"
+  ],
+  "Programs": [
+    ".exe",
+    ".msi"
+  ],
+  "Audio_Video": [
+    ".mp3",
+    ".wav",
+    ".mp4",
+    ".mkv",
+    ".avi"
+  ]
+}

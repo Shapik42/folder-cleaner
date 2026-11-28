@@ -9,6 +9,7 @@ DEFAULT_RULES: dict[str, list[str]] = {
     "Audio_Video": [".mp3", ".wav", ".mp4", ".mkv", ".avi"],
 }
 
+
 def load_rules(filepath: str = "rules.json") -> dict[str, list[str]]:
     path = Path(filepath)
     if not path.exists():
@@ -16,6 +17,7 @@ def load_rules(filepath: str = "rules.json") -> dict[str, list[str]]:
         return DEFAULT_RULES
     with open(path, "r", encoding="utf-8") as file:
         return json.load(file)
+
 
 def save_rules(rules: dict[str, list[str]], filepath: str = "rules.json") -> None:
     with open(filepath, "w", encoding="utf-8") as file:
